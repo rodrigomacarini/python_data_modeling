@@ -126,5 +126,34 @@ Open terminal and use
 python main.py
 ```
 
+## Libraries & Usage
 
-TODO: incluir as dependencias e para que cada uma serve
+This project leverages a minimal and focused set of Python libraries to ensure clarity, performance, and maintainability.
+
+### Pandas
+
+Used for data manipulation and analysis.
+
+Loading the dataset (read_csv)
+Data cleaning (handling duplicates, missing values, type conversion)
+Feature engineering (creation of quality and efficiency metrics)
+Aggregations (groupby) for performance and quality analysis
+
+Where it is used:
+
+src/data_cleaning.py → data loading and preprocessing
+src/analysis.py → grouping and statistical analysis
+
+### Matplotlib
+
+Used for data visualization and exploratory analysis.
+
+Scatter plots to analyze relationships (e.g., humidity vs air bubbles)
+Bar charts for comparing machine performance (quality and efficiency)
+
+Where it is used:
+
+src/visualization.py → generation of plots and charts
+
+### Author
+Rodrigo Macarini 
